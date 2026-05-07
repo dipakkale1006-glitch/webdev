@@ -1,0 +1,8 @@
+/* External CSS */
+.main-heading {
+    color: darkred;
+    text-transform: uppercase;
+    text-align: center;
+    border-bottom: 2px solid darkred;
+    padding-bottom: 10px;
+}

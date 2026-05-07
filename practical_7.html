@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 7 - Dynamic Content (DOM)</title>
+</head>
+<body>
+    <h2>DOM Manipulation</h2>
+    
+    <div id="contentBox" style="padding: 20px; border: 1px solid #ccc; margin-bottom: 20px;">
+        <p>This is the original content.</p>
+    </div>
+    
+    <button onclick="changeContent()">Change Content</button>
+    <button onclick="addElement()">Add New Element</button>
+    <button onclick="changeStyle()">Change Style</button>
+
+    <script>
+        function changeContent() {
+            document.getElementById("contentBox").innerHTML = "<h3>Content Changed!</h3><p>This content was inserted using JavaScript.</p>";
+        }
+        
+        function addElement() {
+            var newPara = document.createElement("p");
+            var textNode = document.createTextNode("This is a newly created paragraph element appended to the box.");
+            newPara.appendChild(textNode);
+            document.getElementById("contentBox").appendChild(newPara);
+        }
+        
+        function changeStyle() {
+            var box = document.getElementById("contentBox");
+            box.style.backgroundColor = "lightblue";
+            box.style.color = "darkblue";
+            box.style.borderRadius = "10px";
+        }
+    </script>
+</body>
+</html>
